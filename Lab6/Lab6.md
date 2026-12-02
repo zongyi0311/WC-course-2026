@@ -37,9 +37,7 @@ Complete the data collection and confirm that RRC Setup succeeded before analyzi
 Before starting the lab, confirm that:
 
 1. The OAI gNB and NR UE have been built.
-2. The OAI 5GC is running, and the AMF address is `192.168.70.133`.
-3. The host address used on the Core network is `192.168.70.129`.
-4. All commands below are executed from the `openairinterface5g` root directory.
+2. All commands below are executed from the `openairinterface5g` root directory.
 
 This lab does not analyze Core procedures. The Core is started only to allow the normal SA UE procedure to run reliably.
 ## 4. Start the NTN System and Collect Data
