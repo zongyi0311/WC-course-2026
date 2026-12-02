@@ -114,9 +114,9 @@ sudo -E stdbuf -oL -eL \
   --numerology 0 \
   --ssb 60 \
   --rfsim \
-  --rfsimulator.[0].serveraddr 127.0.0.1 \
-  --rfsimulator.[0].prop_delay 20 \
-  --rfsimulator.[0].options chanmod \
+  --rfsimulator.serveraddr 127.0.0.1 \
+  --rfsimulator.prop_delay 20 \
+  --rfsimulator.options chanmod \
   --time-sync-I 0.1 \
   --ntn-initial-time-drift -46 \
   --initial-fo 57340 \
