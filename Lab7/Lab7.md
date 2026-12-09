@@ -190,12 +190,12 @@ cd ~/openairinterface5g/cmake_targets/ran_build/build
 sudo -E env RFSIMULATOR=server stdbuf -oL -eL ./nr-softmodem \
   -O ../../../ci-scripts/conf_files/gnb.sa.band78.106prb.rfsim.conf \
   --rfsim \
-  --gNBs.[0].plmn_list.[0].mcc 208 \
-  --gNBs.[0].plmn_list.[0].mnc 95 \
-  --gNBs.[0].tracking_area_code 40960 \
-  --gNBs.[0].amf_ip_address.[0].ipv4 192.168.70.132 \
-  --gNBs.[0].NETWORK_INTERFACES.GNB_IPV4_ADDRESS_FOR_NG_AMF 192.168.70.129 \
-  --gNBs.[0].NETWORK_INTERFACES.GNB_IPV4_ADDRESS_FOR_NGU 192.168.70.129 \
+  --gNBs.plmn_list.mcc 208 \
+  --gNBs.plmn_list.mnc 95 \
+  --gNBs.tracking_area_code 40960 \
+  --gNBs.amf_ip_address.ipv4 192.168.70.132 \
+  --gNBs.NETWORK_INTERFACES.GNB_IPV4_ADDRESS_FOR_NG_AMF 192.168.70.129 \
+  --gNBs.NETWORK_INTERFACES.GNB_IPV4_ADDRESS_FOR_NGU 192.168.70.129 \
   2>&1 | tee ../../../lab7-artifacts/gnb.log
 ```
 
